@@ -6,8 +6,8 @@ nos dois sentidos:
 
 | Pergunta | Trabalho | Parâmetro | DOI |
 |---|---|---|---|
-| Quanto o campo eletromagnético curva o espaço-tempo? (campo → geometria) | [Compactação gravitacional da energia eletromagnética](artigos/compactacao-gravitacional-em.pdf) | $C_{EM} = \dfrac{2G\,U_{EM}}{R\,c^4}$ | [10.5281/zenodo.21731676](https://doi.org/10.5281/zenodo.21731676) |
-| Quanto o espaço-tempo curvo altera o campo eletromagnético? (geometria → campo) | [Distorção gravitacional de campos eletromagnéticos](artigos/distorcao-gravitacional-em.pdf) | $D_{EM} = \dfrac{2GM}{R\,c^2}$ | [10.5281/zenodo.21732041](https://doi.org/10.5281/zenodo.21732041) |
+| Quanto o campo eletromagnético curva o espaço-tempo? (campo → geometria) | [Compactação gravitacional da energia eletromagnética](artigos/compactacao-gravitacional-em.pdf) | $C_{EM} = \dfrac{2G\,U_{EM}}{R\,c^4}$ | [10.5281/zenodo.21731675](https://doi.org/10.5281/zenodo.21731675) |
+| Quanto o espaço-tempo curvo altera o campo eletromagnético? (geometria → campo) | [Distorção gravitacional de campos eletromagnéticos](artigos/distorcao-gravitacional-em.pdf) | $D_{EM} = \dfrac{2GM}{R\,c^2}$ | [10.5281/zenodo.21732040](https://doi.org/10.5281/zenodo.21732040) |
 
 Autor: **Victor Augustus Duarte**, licenciado em Física pela Universidade
 Cidade de São Paulo.
@@ -44,15 +44,25 @@ Os PDFs são idênticos aos publicados no Zenodo (mesmo checksum MD5).
 
 ## Como citar
 
-Use o DOI de cada trabalho. Exemplo (ABNT):
+Use o DOI de cada trabalho. Os DOIs acima sempre levam à versão mais recente
+no Zenodo. Exemplo (ABNT):
 
 > DUARTE, Victor Augustus. **Compactação gravitacional da energia
 > eletromagnética**: definição quase-local, limites de escala e formulação em
-> simetria esférica. Zenodo, 2026. Preprint. DOI: 10.5281/zenodo.21731676.
+> simetria esférica. Zenodo, 2026. Preprint. DOI: 10.5281/zenodo.21731675.
 
 > DUARTE, Victor Augustus. **Distorção gravitacional de campos
-> eletromagnéticos**: redshift, deflexão e formulação covariante em simetria
-> esférica e em rotação. Zenodo, 2026. Preprint. DOI: 10.5281/zenodo.21732041.
+> eletromagnéticos**: desvio para o vermelho, deflexão e formulação covariante em simetria
+> esférica e em rotação. Zenodo, 2026. Preprint. DOI: 10.5281/zenodo.21732040.
+
+## Versões
+
+- **v2 (17/12/2026)**: revisão de linguagem nos dois artigos. Trocas de palavras
+  ambíguas ou informais ("marginalmente", "torcida", "ingênuo", "rascunho") e de
+  termos em inglês no meio do texto ("sourced", "redshift", "frame-dragging") por
+  equivalentes em português. Nenhuma fórmula, resultado ou referência mudou.
+- **v1 (01/08/2026)**: publicação original, ainda disponível no histórico de
+  versões de cada registro no Zenodo.
 
 ## Como contribuir
 

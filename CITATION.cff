@@ -6,19 +6,21 @@ authors:
   - family-names: Duarte
     given-names: Victor Augustus
     affiliation: Universidade Cidade de São Paulo
+version: "2"
+date-released: 2026-12-17
 license: CC-BY-4.0
 keywords:
   - eletromagnetismo
   - relatividade geral
   - Einstein-Maxwell
   - compactação gravitacional
-  - redshift gravitacional
+  - desvio gravitacional para o vermelho
 identifiers:
   - type: doi
-    value: 10.5281/zenodo.21731676
+    value: 10.5281/zenodo.21731675
     description: "Compactação gravitacional da energia eletromagnética"
   - type: doi
-    value: 10.5281/zenodo.21732041
+    value: 10.5281/zenodo.21732040
     description: "Distorção gravitacional de campos eletromagnéticos"
 preferred-citation:
   type: article
@@ -26,18 +28,18 @@ preferred-citation:
   authors:
     - family-names: Duarte
       given-names: Victor Augustus
-  doi: 10.5281/zenodo.21731676
+  doi: 10.5281/zenodo.21731675
   year: 2026
   publisher:
     name: Zenodo
   status: preprint
 references:
   - type: article
-    title: "Distorção gravitacional de campos eletromagnéticos: redshift, deflexão e formulação covariante em simetria esférica e em rotação"
+    title: "Distorção gravitacional de campos eletromagnéticos: desvio para o vermelho, deflexão e formulação covariante em simetria esférica e em rotação"
     authors:
       - family-names: Duarte
         given-names: Victor Augustus
-    doi: 10.5281/zenodo.21732041
+    doi: 10.5281/zenodo.21732040
     year: 2026
     publisher:
       name: Zenodo

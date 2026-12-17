@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "Se usar estes trabalhos, cite o preprint correspondente pelo DOI."
+title: "Gravidade e eletromagnetismo: compactação e distorção"
+type: dataset
+authors:
+  - family-names: Duarte
+    given-names: Victor Augustus
+    affiliation: Universidade Cidade de São Paulo
+license: CC-BY-4.0
+keywords:
+  - eletromagnetismo
+  - relatividade geral
+  - Einstein-Maxwell
+  - compactação gravitacional
+  - redshift gravitacional
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.21731676
+    description: "Compactação gravitacional da energia eletromagnética"
+  - type: doi
+    value: 10.5281/zenodo.21732041
+    description: "Distorção gravitacional de campos eletromagnéticos"
+preferred-citation:
+  type: article
+  title: "Compactação gravitacional da energia eletromagnética: definição quase-local, limites de escala e formulação em simetria esférica"
+  authors:
+    - family-names: Duarte
+      given-names: Victor Augustus
+  doi: 10.5281/zenodo.21731676
+  year: 2026
+  publisher:
+    name: Zenodo
+  status: preprint
+references:
+  - type: article
+    title: "Distorção gravitacional de campos eletromagnéticos: redshift, deflexão e formulação covariante em simetria esférica e em rotação"
+    authors:
+      - family-names: Duarte
+        given-names: Victor Augustus
+    doi: 10.5281/zenodo.21732041
+    year: 2026
+    publisher:
+      name: Zenodo
+    status: preprint

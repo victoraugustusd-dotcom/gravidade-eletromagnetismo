@@ -12,6 +12,19 @@ nos dois sentidos:
 Autor: **Victor Augustus Duarte**, licenciado em Física pela Universidade
 Cidade de São Paulo.
 
+## Ler no navegador
+
+Os dois artigos também podem ser lidos página por página, sem baixar o PDF,
+no [Prisma](https://prisma-v.web.app/artigos/), o site gratuito de estudo do
+autor:
+
+- [Compactação gravitacional da energia eletromagnética](https://prisma-v.web.app/artigos/compactacao-gravitacional/)
+- [Distorção gravitacional de campos eletromagnéticos](https://prisma-v.web.app/artigos/distorcao-gravitacional/)
+
+Para a base de que os artigos partem (gravitação, eletromagnetismo e
+relatividade, com fórmulas explicadas e simulações), veja as
+[notas de Física do Prisma](https://prisma-v.web.app/notas/).
+
 ## Em linguagem simples
 
 - **Toda energia pesa.** Pela relatividade geral, até a energia guardada num

@@ -15,15 +15,15 @@ Cidade de São Paulo.
 ## Ler no navegador
 
 Os dois artigos também podem ser lidos página por página, sem baixar o PDF,
-no [Prisma](https://prisma-v.web.app/artigos/), o site gratuito de estudo do
+no [FótonLab](https://fotonlab.com.br/artigos/), o site gratuito de estudo do
 autor:
 
-- [Compactação gravitacional da energia eletromagnética](https://prisma-v.web.app/artigos/compactacao-gravitacional/)
-- [Distorção gravitacional de campos eletromagnéticos](https://prisma-v.web.app/artigos/distorcao-gravitacional/)
+- [Compactação gravitacional da energia eletromagnética](https://fotonlab.com.br/artigos/compactacao-gravitacional/)
+- [Distorção gravitacional de campos eletromagnéticos](https://fotonlab.com.br/artigos/distorcao-gravitacional/)
 
 Para a base de que os artigos partem (gravitação, eletromagnetismo e
 relatividade, com fórmulas explicadas e simulações), veja as
-[notas de Física do Prisma](https://prisma-v.web.app/notas/).
+[notas de Física do FótonLab](https://fotonlab.com.br/notas/).
 
 ## Em linguagem simples
 
